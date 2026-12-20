@@ -1,0 +1,24 @@
+{
+  "name": "kirana-udhaar-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digital udhaar (customer credit) ledger for kirana stores. Express + PostgreSQL, deployable on Vercel.",
+  "main": "server.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node db-init.js",
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
